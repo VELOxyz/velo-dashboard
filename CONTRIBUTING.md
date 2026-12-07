@@ -1,6 +1,6 @@
 # Contributing
 
-Velo is split across [velo-core](https://github.com/daniel6yi8-gif/velo-core), [velo-dashboard](https://github.com/daniel6yi8-gif/velo-dashboard) and [velo-sdk](https://github.com/daniel6yi8-gif/velo-sdk). The general rules (picking issues, PR checklist, money-code tests) are in [velo-core's CONTRIBUTING.md](https://github.com/daniel6yi8-gif/velo-core/blob/main/CONTRIBUTING.md).
+Velo is split across [velo-core](https://github.com/VELOxyz/velo-core), [velo-dashboard](https://github.com/VELOxyz/velo-dashboard) and [velo-sdk](https://github.com/VELOxyz/velo-sdk). The general rules (picking issues, PR checklist, money-code tests) are in [velo-core's CONTRIBUTING.md](https://github.com/VELOxyz/velo-core/blob/main/CONTRIBUTING.md).
 
 1. Pick an open issue here, comment that you want it, and wait to be assigned.
 2. One issue per PR, reference it (`Closes #N`), keep CI green.
