@@ -12,6 +12,8 @@ Velo is split into three repos:
 | [velo-dashboard](https://github.com/daniel6yi8-gif/velo-dashboard) | Merchant dashboard + hosted checkout (`/pay/:id`), Next.js |
 | [velo-sdk](https://github.com/daniel6yi8-gif/velo-sdk) | `@velo/pay`: create invoices, verify webhooks |
 
+The home page `/` is a static landing page, `public/landing.html` (served via a rewrite in `next.config.ts`; Tailwind from its CDN, no build step).
+
 ## Run it
 
 Needs Node 22+ and a running [velo-core](https://github.com/daniel6yi8-gif/velo-core) API.
